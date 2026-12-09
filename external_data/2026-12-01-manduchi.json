@@ -1,0 +1,2795 @@
+[
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-121 5hmC alpha",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-121",
+         "assay" : "ONT",
+         "cell_type" : "alpha",
+         "signal" : "modification %"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-alpha.merged.snp_filt.5hmC.bw"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-121 5mC alpha",
+      "metadata" : {
+         "modification" : "5mC",
+         "donor" : "HPAP-121",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-alpha.merged.snp_filt.5mC.bw"
+   },
+   {
+      "metadata" : {
+         "donor" : "HPAP-121",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-alpha.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-121 5hmC+5mC alpha"
+   },
+   {
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT",
+         "modification" : "5hmC",
+         "donor" : "HPAP-121",
+         "estimated_purity" : "75%-100%"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-beta.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-121 5hmC beta"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-121 5mC beta",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-121"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-beta.merged.snp_filt.5mC.bw",
+      "type" : "bigwig"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-121 5hmC+5mC beta",
+      "metadata" : {
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-121",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-beta.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "type" : "bigwig"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-121 5hmC exocrine",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "donor" : "HPAP-121",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-exocrine.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig"
+   },
+   {
+      "name" : "HPAP-121 5mC exocrine",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-exocrine.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "donor" : "HPAP-121",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP121-exocrine.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-121"
+      },
+      "name" : "HPAP-121 5hmC+5mC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP124-beta.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-124",
+         "modification" : "5hmC"
+      },
+      "name" : "HPAP-124 5hmC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-124 5mC beta",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-124",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP124-beta.merged.snp_filt.5mC.bw"
+   },
+   {
+      "metadata" : {
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-124",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP124-beta.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "showOnHubLoad" : true,
+      "name" : "HPAP-124 5hmC+5mC beta"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-126 5hmC beta",
+      "metadata" : {
+         "donor" : "HPAP-126",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP126-beta.merged.snp_filt.5hmC.bw"
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP126-beta.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-126"
+      },
+      "name" : "HPAP-126 5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP126-beta.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-126",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "name" : "HPAP-126 5hmC+5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-alpha.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "donor" : "HPAP-127",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-127 5hmC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-127 5mC alpha",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-127",
+         "modification" : "5mC",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "alpha"
+      },
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-alpha.merged.snp_filt.5mC.bw",
+      "type" : "bigwig"
+   },
+   {
+      "metadata" : {
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "donor" : "HPAP-127",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-alpha.merged.snp_filt.5hPmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-127 5hmC+5mC alpha"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-127 5hmC beta",
+      "metadata" : {
+         "modification" : "5hmC",
+         "donor" : "HPAP-127",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-beta.merged.snp_filt.5hmC.bw"
+   },
+   {
+      "metadata" : {
+         "donor" : "HPAP-127",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-beta.merged.snp_filt.5mC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-127 5mC beta"
+   },
+   {
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-beta.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-127",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-127 5hmC+5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "modification" : "5hmC",
+         "donor" : "HPAP-127",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-exocrine.merged.snp_filt.5hmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-127 5hmC exocrine"
+   },
+   {
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-exocrine.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "donor" : "HPAP-127",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-127 5mC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-127"
+      },
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP127-exocrine.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-127 5hmC+5mC exocrine"
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-129"
+      },
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP129-beta.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-129 5hmC beta"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-129 5mC beta",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-129",
+         "modification" : "5mC",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP129-beta.merged.snp_filt.5mC.bw"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-129 5hmC+5mC beta",
+      "metadata" : {
+         "donor" : "HPAP-129",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP129-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig"
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-133",
+         "modification" : "5hmC",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP133-beta.merged.snp_filt.5hmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-133 5hmC beta"
+   },
+   {
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP133-beta.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-133"
+      },
+      "name" : "HPAP-133 5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP133-beta.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-133",
+         "modification" : "5hmC+5mC"
+      },
+      "name" : "HPAP-133 5hmC+5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "donor" : "HPAP-136",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP136-beta.merged.snp_filt.5hmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-136 5hmC beta"
+   },
+   {
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP136-beta.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "donor" : "HPAP-136",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-136 5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-136",
+         "modification" : "5hmC+5mC"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP136-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-136 5hmC+5mC beta"
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "estimated_purity" : "50%-75%",
+         "donor" : "HPAP-140",
+         "modification" : "5hmC"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP140-alpha.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-140 5hmC alpha"
+   },
+   {
+      "name" : "HPAP-140 5mC alpha",
+      "showOnHubLoad" : true,
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP140-alpha.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "donor" : "HPAP-140",
+         "modification" : "5mC",
+         "estimated_purity" : "50%-75%"
+      }
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-140 5hmC+5mC alpha",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "estimated_purity" : "50%-75%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-140"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP140-alpha.merged.snp_filt.5hPmC.bw"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-140 5hmC exocrine",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-140",
+         "modification" : "5hmC",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "exocrine"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP140-exocrine.merged.snp_filt.5hmC.bw"
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-140",
+         "modification" : "5mC"
+      },
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP140-exocrine.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "showOnHubLoad" : true,
+      "name" : "HPAP-140 5mC exocrine"
+   },
+   {
+      "name" : "HPAP-140 5hmC+5mC exocrine",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP140-exocrine.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "metadata" : {
+         "donor" : "HPAP-140",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "metadata" : {
+         "modification" : "5hmC",
+         "donor" : "HPAP-142",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP142-beta.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-142 5hmC beta"
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-142",
+         "modification" : "5mC",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP142-beta.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-142 5mC beta"
+   },
+   {
+      "metadata" : {
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "donor" : "HPAP-142",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP142-beta.merged.snp_filt.5hPmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-142 5hmC+5mC beta"
+   },
+   {
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP144-beta.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-144",
+         "modification" : "5hmC",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "name" : "HPAP-144 5hmC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "donor" : "HPAP-144",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP144-beta.merged.snp_filt.5mC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-144 5mC beta"
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP144-beta.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-144",
+         "modification" : "5hmC+5mC",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "name" : "HPAP-144 5hmC+5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT",
+         "donor" : "HPAP-155",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP155-alpha.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-155 5hmC alpha"
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP155-alpha.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT",
+         "modification" : "5mC",
+         "donor" : "HPAP-155",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-155 5mC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "name" : "HPAP-155 5hmC+5mC alpha",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP155-alpha.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-155",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "name" : "HPAP-155 5hmC beta",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP155-beta.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT",
+         "modification" : "5hmC",
+         "donor" : "HPAP-155",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-155 5mC beta",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-155"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP155-beta.merged.snp_filt.5mC.bw"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-155 5hmC+5mC beta",
+      "metadata" : {
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-155",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP155-beta.merged.snp_filt.5hPmC.bw"
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP157-beta.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT",
+         "donor" : "HPAP-157",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-157 5hmC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP157-beta.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT",
+         "modification" : "5mC",
+         "donor" : "HPAP-157",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-157 5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "name" : "HPAP-157 5hmC+5mC beta",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP157-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-157",
+         "modification" : "5hmC+5mC"
+      }
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-158 5hmC beta",
+      "metadata" : {
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "donor" : "HPAP-158",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP158-beta.merged.snp_filt.5hmC.bw"
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP158-beta.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "modification" : "5mC",
+         "donor" : "HPAP-158",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-158 5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "name" : "HPAP-158 5hmC+5mC beta",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP158-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "donor" : "HPAP-158",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-160 5hmC alpha",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-160",
+         "assay" : "ONT",
+         "cell_type" : "alpha",
+         "signal" : "modification %"
+      },
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP160-alpha.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      }
+   },
+   {
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP160-alpha.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-160",
+         "modification" : "5mC",
+         "assay" : "ONT",
+         "cell_type" : "alpha",
+         "signal" : "modification %"
+      },
+      "name" : "HPAP-160 5mC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP160-alpha.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "donor" : "HPAP-160",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-160 5hmC+5mC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP160-exocrine.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-160",
+         "modification" : "5hmC",
+         "assay" : "ONT",
+         "cell_type" : "exocrine",
+         "signal" : "modification %"
+      },
+      "name" : "HPAP-160 5hmC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP160-exocrine.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-160",
+         "modification" : "5mC"
+      },
+      "name" : "HPAP-160 5mC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP160-exocrine.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-160",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "exocrine"
+      },
+      "name" : "HPAP-160 5hmC+5mC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP161-beta.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT",
+         "donor" : "HPAP-161",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-161 5hmC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-161"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP161-beta.merged.snp_filt.5mC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-161 5mC beta"
+   },
+   {
+      "name" : "HPAP-161 5hmC+5mC beta",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP161-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-161",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-162",
+         "modification" : "5hmC"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP162-beta.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-162 5hmC beta"
+   },
+   {
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP162-beta.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-162",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta"
+      },
+      "name" : "HPAP-162 5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-162",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP162-beta.merged.snp_filt.5hPmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-162 5hmC+5mC beta"
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-alpha.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "modification" : "5hmC",
+         "donor" : "HPAP-174",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-174 5hmC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "name" : "HPAP-174 5mC alpha",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-alpha.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-174"
+      }
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-174 5hmC+5mC alpha",
+      "metadata" : {
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-174",
+         "estimated_purity" : "75%-100%"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-alpha.merged.snp_filt.5hPmC.bw"
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-174",
+         "modification" : "5hmC"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-beta.merged.snp_filt.5hmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-174 5hmC beta"
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-beta.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "modification" : "5mC",
+         "donor" : "HPAP-174",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-174 5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-174",
+         "modification" : "5hmC+5mC",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-174 5hmC+5mC beta"
+   },
+   {
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-exocrine.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "modification" : "5hmC",
+         "donor" : "HPAP-174",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-174 5hmC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "name" : "HPAP-174 5mC exocrine",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-exocrine.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "modification" : "5mC",
+         "donor" : "HPAP-174",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "name" : "HPAP-174 5hmC+5mC exocrine",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP174-exocrine.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-174",
+         "modification" : "5hmC+5mC",
+         "assay" : "ONT",
+         "cell_type" : "exocrine",
+         "signal" : "modification %"
+      }
+   },
+   {
+      "name" : "HPAP-175 5hmC alpha",
+      "showOnHubLoad" : true,
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-alpha.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "donor" : "HPAP-175",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "name" : "HPAP-175 5mC alpha",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-alpha.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "modification" : "5mC",
+         "donor" : "HPAP-175",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "name" : "HPAP-175 5hmC+5mC alpha",
+      "showOnHubLoad" : true,
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-alpha.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-175",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-beta.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-175"
+      },
+      "name" : "HPAP-175 5hmC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-175 5mC beta",
+      "metadata" : {
+         "donor" : "HPAP-175",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-beta.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      }
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-175",
+         "modification" : "5hmC+5mC",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-beta.merged.snp_filt.5hPmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-175 5hmC+5mC beta"
+   },
+   {
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-exocrine.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "donor" : "HPAP-175",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-175 5hmC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-175 5mC exocrine",
+      "metadata" : {
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "donor" : "HPAP-175",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-exocrine.merged.snp_filt.5mC.bw",
+      "type" : "bigwig"
+   },
+   {
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP175-exocrine.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-175",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-175 5hmC+5mC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-177 5hmC beta",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-177",
+         "modification" : "5hmC",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP177-beta.merged.snp_filt.5hmC.bw"
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-177"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP177-beta.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-177 5mC beta"
+   },
+   {
+      "name" : "HPAP-177 5hmC+5mC beta",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP177-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-177"
+      }
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-181",
+         "modification" : "5hmC",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "alpha"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-alpha.merged.snp_filt.5hmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-181 5hmC alpha"
+   },
+   {
+      "name" : "HPAP-181 5mC alpha",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-alpha.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "modification" : "5mC",
+         "donor" : "HPAP-181",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-alpha.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT",
+         "donor" : "HPAP-181",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-181 5hmC+5mC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-181 5hmC beta",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-181",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-beta.merged.snp_filt.5hmC.bw"
+   },
+   {
+      "name" : "HPAP-181 5mC beta",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-beta.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-181",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      }
+   },
+   {
+      "name" : "HPAP-181 5hmC+5mC beta",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-beta.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-181",
+         "modification" : "5hmC+5mC",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      }
+   },
+   {
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-exocrine.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "modification" : "5hmC",
+         "donor" : "HPAP-181",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-181 5hmC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-181 5mC exocrine",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "modification" : "5mC",
+         "donor" : "HPAP-181",
+         "estimated_purity" : "75%-100%"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-exocrine.merged.snp_filt.5mC.bw"
+   },
+   {
+      "name" : "HPAP-181 5hmC+5mC exocrine",
+      "showOnHubLoad" : true,
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP181-exocrine.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-181",
+         "modification" : "5hmC+5mC",
+         "assay" : "ONT",
+         "cell_type" : "exocrine",
+         "signal" : "modification %"
+      }
+   },
+   {
+      "name" : "HPAP-182 5hmC alpha",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-alpha.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT",
+         "modification" : "5hmC",
+         "donor" : "HPAP-182",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "metadata" : {
+         "donor" : "HPAP-182",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-alpha.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-182 5mC alpha"
+   },
+   {
+      "name" : "HPAP-182 5hmC+5mC alpha",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-alpha.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-182",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-182",
+         "modification" : "5hmC"
+      },
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-beta.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-182 5hmC beta"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-182 5mC beta",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-182"
+      },
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-beta.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      }
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-beta.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-182",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-182 5hmC+5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-182",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "exocrine"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-exocrine.merged.snp_filt.5hmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-182 5hmC exocrine"
+   },
+   {
+      "name" : "HPAP-182 5mC exocrine",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-exocrine.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-182",
+         "modification" : "5mC"
+      }
+   },
+   {
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP182-exocrine.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "metadata" : {
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-182",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-182 5hmC+5mC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "name" : "HPAP-183 5hmC alpha",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-alpha.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-183",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "alpha"
+      }
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-183",
+         "modification" : "5mC",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "alpha"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-alpha.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-183 5mC alpha"
+   },
+   {
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-alpha.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-183",
+         "modification" : "5hmC+5mC",
+         "assay" : "ONT",
+         "cell_type" : "alpha",
+         "signal" : "modification %"
+      },
+      "name" : "HPAP-183 5hmC+5mC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "name" : "HPAP-183 5hmC beta",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-beta.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-183",
+         "modification" : "5hmC"
+      }
+   },
+   {
+      "metadata" : {
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "modification" : "5mC",
+         "donor" : "HPAP-183",
+         "estimated_purity" : "75%-100%"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-beta.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-183 5mC beta"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-183 5hmC+5mC beta",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-183",
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig"
+   },
+   {
+      "name" : "HPAP-183 5hmC exocrine",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-exocrine.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "donor" : "HPAP-183",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "name" : "HPAP-183 5mC exocrine",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-exocrine.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "modification" : "5mC",
+         "donor" : "HPAP-183",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-183 5hmC+5mC exocrine",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-183",
+         "modification" : "5hmC+5mC"
+      },
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP183-exocrine.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig"
+   },
+   {
+      "name" : "HPAP-185 5hmC alpha",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP185-alpha.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-185",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "alpha"
+      }
+   },
+   {
+      "name" : "HPAP-185 5mC alpha",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP185-alpha.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-185",
+         "modification" : "5mC",
+         "assay" : "ONT",
+         "cell_type" : "alpha",
+         "signal" : "modification %"
+      }
+   },
+   {
+      "name" : "HPAP-185 5hmC+5mC alpha",
+      "showOnHubLoad" : true,
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP185-alpha.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "type" : "bigwig",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-185",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP185-exocrine.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "modification" : "5hmC",
+         "donor" : "HPAP-185",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-185 5hmC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "name" : "HPAP-185 5mC exocrine",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP185-exocrine.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "donor" : "HPAP-185",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "name" : "HPAP-185 5hmC+5mC exocrine",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP185-exocrine.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-185",
+         "modification" : "5hmC+5mC"
+      }
+   },
+   {
+      "name" : "HPAP-189 5hmC alpha",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-alpha.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "donor" : "HPAP-189",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-alpha.merged.snp_filt.5mC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "metadata" : {
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "donor" : "HPAP-189",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%"
+      },
+      "name" : "HPAP-189 5mC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-alpha.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-189"
+      },
+      "name" : "HPAP-189 5hmC+5mC alpha",
+      "showOnHubLoad" : true
+   },
+   {
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-beta.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-189",
+         "modification" : "5hmC"
+      },
+      "name" : "HPAP-189 5hmC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-189 5mC beta",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-189",
+         "modification" : "5mC"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-beta.merged.snp_filt.5mC.bw"
+   },
+   {
+      "name" : "HPAP-189 5hmC+5mC beta",
+      "showOnHubLoad" : true,
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-beta.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-189",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      }
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-exocrine.merged.snp_filt.5hmC.bw",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-189",
+         "modification" : "5hmC",
+         "assay" : "ONT",
+         "cell_type" : "exocrine",
+         "signal" : "modification %"
+      },
+      "name" : "HPAP-189 5hmC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "metadata" : {
+         "modification" : "5mC",
+         "donor" : "HPAP-189",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT"
+      },
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-exocrine.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-189 5mC exocrine"
+   },
+   {
+      "metadata" : {
+         "donor" : "HPAP-189",
+         "modification" : "5hmC+5mC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP189-exocrine.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "showOnHubLoad" : true,
+      "name" : "HPAP-189 5hmC+5mC exocrine"
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-190 5hmC alpha",
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-190",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "alpha"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP190-alpha.merged.snp_filt.5hmC.bw"
+   },
+   {
+      "metadata" : {
+         "cell_type" : "alpha",
+         "signal" : "modification %",
+         "assay" : "ONT",
+         "modification" : "5mC",
+         "donor" : "HPAP-190",
+         "estimated_purity" : "75%-100%"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP190-alpha.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-190 5mC alpha"
+   },
+   {
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "alpha",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-190",
+         "estimated_purity" : "75%-100%"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP190-alpha.merged.snp_filt.5hPmC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-190 5hmC+5mC alpha"
+   },
+   {
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT",
+         "modification" : "5hmC",
+         "donor" : "HPAP-190",
+         "estimated_purity" : "50%-75%"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP190-exocrine.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-190 5hmC exocrine"
+   },
+   {
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP190-exocrine.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "metadata" : {
+         "donor" : "HPAP-190",
+         "modification" : "5mC",
+         "estimated_purity" : "50%-75%",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "name" : "HPAP-190 5mC exocrine",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-190 5hmC+5mC exocrine",
+      "metadata" : {
+         "estimated_purity" : "50%-75%",
+         "donor" : "HPAP-190",
+         "modification" : "5hmC+5mC",
+         "assay" : "ONT",
+         "cell_type" : "exocrine",
+         "signal" : "modification %"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP190-exocrine.merged.snp_filt.5hPmC.bw"
+   },
+   {
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC",
+         "donor" : "HPAP-192"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP192-beta.merged.snp_filt.5hmC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-192 5hmC beta"
+   },
+   {
+      "metadata" : {
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-192",
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP192-beta.merged.snp_filt.5mC.bw",
+      "type" : "bigwig",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-192 5mC beta"
+   },
+   {
+      "name" : "HPAP-192 5hmC+5mC beta",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP192-beta.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-192",
+         "estimated_purity" : "75%-100%"
+      }
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-193 5hmC beta",
+      "metadata" : {
+         "assay" : "ONT",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "estimated_purity" : "75%-100%",
+         "donor" : "HPAP-193",
+         "modification" : "5hmC"
+      },
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP193-beta.merged.snp_filt.5hmC.bw",
+      "options" : {
+         "yMax" : 100,
+         "yMin" : 0,
+         "yScale" : "fixed"
+      }
+   },
+   {
+      "metadata" : {
+         "donor" : "HPAP-193",
+         "modification" : "5mC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "beta",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMin" : 0,
+         "yMax" : 100
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP193-beta.merged.snp_filt.5mC.bw",
+      "showOnHubLoad" : true,
+      "name" : "HPAP-193 5mC beta"
+   },
+   {
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP193-beta.merged.snp_filt.5hPmC.bw",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "beta",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-193"
+      },
+      "name" : "HPAP-193 5hmC+5mC beta",
+      "showOnHubLoad" : true
+   },
+   {
+      "showOnHubLoad" : true,
+      "name" : "HPAP-193 5hmC exocrine",
+      "metadata" : {
+         "donor" : "HPAP-193",
+         "modification" : "5hmC",
+         "estimated_purity" : "75%-100%",
+         "signal" : "modification %",
+         "cell_type" : "exocrine",
+         "assay" : "ONT"
+      },
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP193-exocrine.merged.snp_filt.5hmC.bw",
+      "type" : "bigwig"
+   },
+   {
+      "name" : "HPAP-193 5mC exocrine",
+      "showOnHubLoad" : true,
+      "type" : "bigwig",
+      "options" : {
+         "yScale" : "fixed",
+         "yMax" : 100,
+         "yMin" : 0
+      },
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP193-exocrine.merged.snp_filt.5mC.bw",
+      "metadata" : {
+         "assay" : "ONT",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "estimated_purity" : "75%-100%",
+         "modification" : "5mC",
+         "donor" : "HPAP-193"
+      }
+   },
+   {
+      "metadata" : {
+         "modification" : "5hmC+5mC",
+         "donor" : "HPAP-193",
+         "estimated_purity" : "75%-100%",
+         "cell_type" : "exocrine",
+         "signal" : "modification %",
+         "assay" : "ONT"
+      },
+      "type" : "bigwig",
+      "url" : "https://pub-data.faryabilab.com/wugb/manduchi/2026-12-01/HPAP193-exocrine.merged.snp_filt.5hPmC.bw",
+      "options" : {
+         "yMin" : 0,
+         "yMax" : 100,
+         "yScale" : "fixed"
+      },
+      "showOnHubLoad" : true,
+      "name" : "HPAP-193 5hmC+5mC exocrine"
+   }
+]

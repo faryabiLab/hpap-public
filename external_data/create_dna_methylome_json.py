@@ -7,8 +7,11 @@ that will be used by both front-end and back-end.
 
 import json
 
-
+# TODO: use argv[1] (instead of hard-coded filename)
 input_filename = "original_dna_methylome_bigwigs.json"
+
+# TODO: `2025-12-02`: argv[2]
+
 output_filename = "dna_methylome.json"
 url_prefix = "https://pub-data.faryabilab.com/wugb/"
 
@@ -40,7 +43,7 @@ with open(input_filename) as ifo, open(output_filename, 'w') as ofo:
         # Confirm that different cell types of a donor always have same
         # "assay" value.
         if 'assay' in donor_dict and donor_dict['assay'] != assay_value:
-            print(f"ERROR: different assy in {x['name']}")
+            print(f"ERROR: different assay in {x['name']}")
 
         donor_dict.setdefault('assay', assay_value)
 
