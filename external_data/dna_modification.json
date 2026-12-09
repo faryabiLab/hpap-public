@@ -2833,6 +2833,157 @@
       }
     }
   },
+  "HPAP-121": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "name": "HPAP-121 5hmC alpha",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP121-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-121 5mC alpha",
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP121-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "name": "HPAP-121 5hmC+5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP121-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "name": "HPAP-121 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP121-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-121 5mC beta",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP121-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-121 5hmC+5mC beta",
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP121-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "name": "HPAP-121 5hmC exocrine",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP121-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-121 5mC exocrine",
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP121-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "name": "HPAP-121 5hmC+5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP121-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
   "HPAP-123": {
     "EM-Seq": {
       "alpha": {
@@ -2959,6 +3110,57 @@
           }
         ]
       }
+    },
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "name": "HPAP-124 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP124-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-124 5mC beta",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP124-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "name": "HPAP-124 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP124-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
     }
   },
   "HPAP-125": {
@@ -2984,6 +3186,210 @@
             },
             "type": "bigwig",
             "path": "manduchi/2025-12-18/HPAP125-alpha-5000190.filt.cov.bigwig"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-126": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "name": "HPAP-126 5hmC beta",
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "path": "manduchi/2026-12-01/HPAP126-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "name": "HPAP-126 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP126-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-126 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP126-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-127": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-127 5hmC alpha",
+            "path": "manduchi/2026-12-01/HPAP127-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-127 5mC alpha",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP127-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "name": "HPAP-127 5hmC+5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP127-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "name": "HPAP-127 5hmC beta",
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP127-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "name": "HPAP-127 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP127-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-127 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP127-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "name": "HPAP-127 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP127-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-127 5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP127-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "name": "HPAP-127 5hmC+5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP127-exocrine.merged.snp_filt.5hPmC.bw"
           }
         ]
       }
@@ -3060,6 +3466,57 @@
             },
             "type": "bigwig",
             "path": "manduchi/2025-12-18/HPAP129-exocrine-5000195.filt.cov.bigwig"
+          }
+        ]
+      }
+    },
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "name": "HPAP-129 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP129-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-129 5mC beta",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP129-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-129 5hmC+5mC beta",
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP129-beta.merged.snp_filt.5hPmC.bw"
           }
         ]
       }
@@ -3212,6 +3669,59 @@
             },
             "type": "bigwig",
             "path": "manduchi/2025-12-18/HPAP132-exocrine-5000201.filt.cov.bigwig"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-133": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "name": "HPAP-133 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP133-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "name": "HPAP-133 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP133-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "name": "HPAP-133 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP133-beta.merged.snp_filt.5hPmC.bw"
           }
         ]
       }
@@ -3443,6 +3953,57 @@
           }
         ]
       }
+    },
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "name": "HPAP-136 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP136-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-136 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP136-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "name": "HPAP-136 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP136-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
     }
   },
   "HPAP-137": {
@@ -3520,6 +4081,214 @@
             },
             "type": "bigwig",
             "path": "manduchi/2025-12-18/HPAP139-exocrine-5000208.filt.cov.bigwig"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-140": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "50%-75%",
+              "modification": "5hmC"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "name": "HPAP-140 5hmC alpha",
+            "path": "manduchi/2026-12-01/HPAP140-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-140 5mC alpha",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "50%-75%"
+            },
+            "path": "manduchi/2026-12-01/HPAP140-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-140 5hmC+5mC alpha",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "50%-75%",
+              "modification": "5hmC+5mC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP140-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "name": "HPAP-140 5hmC exocrine",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "path": "manduchi/2026-12-01/HPAP140-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "name": "HPAP-140 5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP140-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-140 5hmC+5mC exocrine",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP140-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-142": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "name": "HPAP-142 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP142-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "name": "HPAP-142 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP142-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "name": "HPAP-142 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP142-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-144": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-144 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP144-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "name": "HPAP-144 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP144-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-144 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP144-beta.merged.snp_filt.5hPmC.bw"
           }
         ]
       }
@@ -3779,6 +4548,106 @@
           }
         ]
       }
+    },
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "name": "HPAP-155 5hmC alpha",
+            "path": "manduchi/2026-12-01/HPAP155-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-155 5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP155-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-155 5hmC+5mC alpha",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP155-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "name": "HPAP-155 5hmC beta",
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP155-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-155 5mC beta",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "path": "manduchi/2026-12-01/HPAP155-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-155 5hmC+5mC beta",
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "path": "manduchi/2026-12-01/HPAP155-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
     }
   },
   "HPAP-156": {
@@ -3828,6 +4697,1638 @@
             },
             "type": "bigwig",
             "path": "manduchi/2025-12-18/HPAP156-exocrine-5000221.filt.cov.bigwig"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-157": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-157 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP157-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-157 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP157-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-157 5hmC+5mC beta",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "path": "manduchi/2026-12-01/HPAP157-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-158": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "name": "HPAP-158 5hmC beta",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "path": "manduchi/2026-12-01/HPAP158-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-158 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP158-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-158 5hmC+5mC beta",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP158-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-160": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "name": "HPAP-160 5hmC alpha",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "path": "manduchi/2026-12-01/HPAP160-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-160 5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP160-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-160 5hmC+5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP160-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-160 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP160-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "name": "HPAP-160 5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP160-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-160 5hmC+5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP160-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-161": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-161 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP161-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "name": "HPAP-161 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP161-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-161 5hmC+5mC beta",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP161-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-162": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "name": "HPAP-162 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP162-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-162 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP162-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "name": "HPAP-162 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP162-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-174": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-174 5hmC alpha",
+            "path": "manduchi/2026-12-01/HPAP174-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-174 5mC alpha",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "path": "manduchi/2026-12-01/HPAP174-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-174 5hmC+5mC alpha",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP174-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "name": "HPAP-174 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP174-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-174 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP174-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "name": "HPAP-174 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP174-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-174 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP174-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-174 5mC exocrine",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP174-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-174 5hmC+5mC exocrine",
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP174-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-175": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "name": "HPAP-175 5hmC alpha",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP175-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-175 5mC alpha",
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP175-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-175 5hmC+5mC alpha",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP175-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "name": "HPAP-175 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP175-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-175 5mC beta",
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP175-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "name": "HPAP-175 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP175-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-175 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP175-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-175 5mC exocrine",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP175-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-175 5hmC+5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP175-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-177": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "name": "HPAP-177 5hmC beta",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP177-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "name": "HPAP-177 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP177-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-177 5hmC+5mC beta",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "path": "manduchi/2026-12-01/HPAP177-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-181": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "name": "HPAP-181 5hmC alpha",
+            "path": "manduchi/2026-12-01/HPAP181-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-181 5mC alpha",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP181-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-181 5hmC+5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP181-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "name": "HPAP-181 5hmC beta",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP181-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-181 5mC beta",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP181-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-181 5hmC+5mC beta",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP181-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-181 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP181-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-181 5mC exocrine",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP181-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-181 5hmC+5mC exocrine",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP181-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-182": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "name": "HPAP-182 5hmC alpha",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP182-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "name": "HPAP-182 5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP182-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-182 5hmC+5mC alpha",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP182-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "name": "HPAP-182 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP182-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-182 5mC beta",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP182-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-182 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP182-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "name": "HPAP-182 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP182-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-182 5mC exocrine",
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "path": "manduchi/2026-12-01/HPAP182-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-182 5hmC+5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP182-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-183": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "name": "HPAP-183 5hmC alpha",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP183-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "name": "HPAP-183 5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP183-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-183 5hmC+5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP183-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "name": "HPAP-183 5hmC beta",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "path": "manduchi/2026-12-01/HPAP183-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "name": "HPAP-183 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP183-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-183 5hmC+5mC beta",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP183-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "name": "HPAP-183 5hmC exocrine",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP183-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-183 5mC exocrine",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP183-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-183 5hmC+5mC exocrine",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP183-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-185": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "name": "HPAP-185 5hmC alpha",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP185-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-185 5mC alpha",
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP185-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-185 5hmC+5mC alpha",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP185-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-185 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP185-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-185 5mC exocrine",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP185-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-185 5hmC+5mC exocrine",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "path": "manduchi/2026-12-01/HPAP185-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-189": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "name": "HPAP-189 5hmC alpha",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP189-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "name": "HPAP-189 5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP189-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "name": "HPAP-189 5hmC+5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP189-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "beta": {
+        "wugb_files": [
+          {
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "name": "HPAP-189 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP189-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-189 5mC beta",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "path": "manduchi/2026-12-01/HPAP189-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-189 5hmC+5mC beta",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "path": "manduchi/2026-12-01/HPAP189-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "name": "HPAP-189 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP189-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "type": "bigwig",
+            "name": "HPAP-189 5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP189-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "name": "HPAP-189 5hmC+5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP189-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-190": {
+    "ONT": {
+      "alpha": {
+        "wugb_files": [
+          {
+            "name": "HPAP-190 5hmC alpha",
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "path": "manduchi/2026-12-01/HPAP190-alpha.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "name": "HPAP-190 5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP190-alpha.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "name": "HPAP-190 5hmC+5mC alpha",
+            "path": "manduchi/2026-12-01/HPAP190-alpha.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC",
+              "estimated_purity": "50%-75%"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "name": "HPAP-190 5hmC exocrine",
+            "path": "manduchi/2026-12-01/HPAP190-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "type": "bigwig",
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "50%-75%",
+              "signal": "modification %"
+            },
+            "name": "HPAP-190 5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP190-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-190 5hmC+5mC exocrine",
+            "metadata": {
+              "estimated_purity": "50%-75%",
+              "modification": "5hmC+5mC",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "path": "manduchi/2026-12-01/HPAP190-exocrine.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-192": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "name": "HPAP-192 5hmC beta",
+            "path": "manduchi/2026-12-01/HPAP192-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "estimated_purity": "75%-100%",
+              "modification": "5mC",
+              "signal": "modification %"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "name": "HPAP-192 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP192-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "name": "HPAP-192 5hmC+5mC beta",
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "metadata": {
+              "signal": "modification %",
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%"
+            },
+            "path": "manduchi/2026-12-01/HPAP192-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      }
+    }
+  },
+  "HPAP-193": {
+    "ONT": {
+      "beta": {
+        "wugb_files": [
+          {
+            "name": "HPAP-193 5hmC beta",
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMax": 100,
+              "yMin": 0,
+              "yScale": "fixed"
+            },
+            "path": "manduchi/2026-12-01/HPAP193-beta.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMin": 0,
+              "yMax": 100
+            },
+            "name": "HPAP-193 5mC beta",
+            "path": "manduchi/2026-12-01/HPAP193-beta.merged.snp_filt.5mC.bw"
+          },
+          {
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5hmC+5mC"
+            },
+            "name": "HPAP-193 5hmC+5mC beta",
+            "path": "manduchi/2026-12-01/HPAP193-beta.merged.snp_filt.5hPmC.bw"
+          }
+        ]
+      },
+      "exocrine": {
+        "wugb_files": [
+          {
+            "name": "HPAP-193 5hmC exocrine",
+            "metadata": {
+              "modification": "5hmC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "type": "bigwig",
+            "path": "manduchi/2026-12-01/HPAP193-exocrine.merged.snp_filt.5hmC.bw"
+          },
+          {
+            "name": "HPAP-193 5mC exocrine",
+            "type": "bigwig",
+            "options": {
+              "yScale": "fixed",
+              "yMax": 100,
+              "yMin": 0
+            },
+            "metadata": {
+              "signal": "modification %",
+              "estimated_purity": "75%-100%",
+              "modification": "5mC"
+            },
+            "path": "manduchi/2026-12-01/HPAP193-exocrine.merged.snp_filt.5mC.bw"
+          },
+          {
+            "metadata": {
+              "modification": "5hmC+5mC",
+              "estimated_purity": "75%-100%",
+              "signal": "modification %"
+            },
+            "type": "bigwig",
+            "options": {
+              "yMin": 0,
+              "yMax": 100,
+              "yScale": "fixed"
+            },
+            "name": "HPAP-193 5hmC+5mC exocrine",
+            "path": "manduchi/2026-12-01/HPAP193-exocrine.merged.snp_filt.5hPmC.bw"
           }
         ]
       }
