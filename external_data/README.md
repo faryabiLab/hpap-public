@@ -8,3 +8,6 @@
 
 * `dna_modification.json`: JSON file that represents the fake DNA methylome
   data. It will be used by both front-end and back-end.
+
+* `merge_dna_modification.py`: Python script that merges new JSON data into
+  the current `dna_modification.json`. Python 3.9+ required.
